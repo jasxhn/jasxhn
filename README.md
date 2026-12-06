@@ -20,7 +20,7 @@ I am a Computer Science Engineering student focused on building scalable backend
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | C++, JavaScript (ES6+), Bash |
+| **Languages** | C++, JavaScript (ES6+), Bash, TypeScript |
 | **Frontend** | React.js, HTML5, CSS3, |
 | **Backend** | Node.js, Express.js, RESTful APIs |
 | **Databases** | PostgreSQL, MongoDB |
@@ -39,17 +39,7 @@ I am a Computer Science Engineering student focused on building scalable backend
 * Designed a modern, responsive user interface with protected routes and seamless authentication using JWT.
 * Deployed the application on Render for live access and integrated a scalable backend architecture.
 * *Tech Stack:* MongoDB, Express.js, React, Node.js, Socket.IO, JWT
-
-### 📝 [MERN Notes App](https://github.com/jasxhn/MERN-NotesApp)
-**Live Demo:** (https://mern-notesapp-ym8r.onrender.com/login)
-**Full Stack Notes Management Application**
-
-* Developed a responsive notes application using the MERN stack with secure user authentication.
-* Implemented CRUD functionality for creating, updating, deleting, and organizing personal notes.
-* Integrated JWT-based authentication and protected routes to ensure secure access to user data.
-* *Tech Stack:* MongoDB, Express.js, React, Node.js, JWT
-
-
+* 
 ---
 
 
